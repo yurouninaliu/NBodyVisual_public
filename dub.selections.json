@@ -1,0 +1,11 @@
+{
+	"fileVersion": 1,
+	"versions": {
+		"bindbc-common": "1.0.4",
+		"bindbc-loader": "1.1.5",
+		"bindbc-opencl": "0.1.1",
+		"bindbc-opengl": "1.1.1",
+		"bindbc-sdl": "1.5.1",
+		"gtk-d": "3.9.0"
+	}
+}

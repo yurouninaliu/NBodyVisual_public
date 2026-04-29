@@ -1,0 +1,22 @@
+{
+	"authors": [
+		"Nina"
+	],
+	"copyright": "Copyright © 2025, Nina",
+	"dependencies": {
+		"bindbc-opencl": "~>0.1.1",
+		"bindbc-opengl": "~>1.1.1",
+		"bindbc-sdl": "~>1.5.1",
+		"gtk-d": "~>3.9.0"
+	},
+	"description": "N Body Visualizer",
+	"license": "proprietary",
+	"name": "prog",
+	"stringImportPaths": [
+		"."
+	],
+	"versions": [
+		"GL_41",
+		"CL_12"
+	]
+}
